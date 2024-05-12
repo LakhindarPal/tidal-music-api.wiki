@@ -21,11 +21,11 @@ A promise that resolves to the information based on the URL type.
 ```javascript
 const { getInfo } = require("tidal-music-api");
 
-// example media ID
-const id = 230064409;
+// example tidal url
+const url = "https://tidal.com/browse/video/319408964";
 
 try {
-  const info = await getInfo(id);
+  const info = await getInfo(url);
   console.log(info);
 } catch (error) {
   console.error("Error:", error);
