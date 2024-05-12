@@ -12,7 +12,7 @@ The URL to extract information from.
 
 ## Returns
 
-`Promise`\<[Track](../models/Track) \| [Artist](../models/Artist) \| [Album](../models/Album) \| [Video](../models/Video) \| [Playlist](../models/Playlist) \| [Mix](../models/Mix)\>
+`Promise`\<[Track](Track) \| [Artist](Artist) \| [Album](Album) \| [Video](Video) \| [Playlist](Playlist) \| [Mix](Mix)\>
 
 A promise that resolves to the information based on the URL type.
 

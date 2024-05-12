@@ -16,7 +16,7 @@ The country code to use for retrieving the mix information. Defaults to "US".
 
 ## Returns
 
-`Promise`\<[Mix](../models/Mix)\>
+`Promise`\<[Mix](Mix)\>
 
 A promise that resolves to a Mix object containing the mix information.
 

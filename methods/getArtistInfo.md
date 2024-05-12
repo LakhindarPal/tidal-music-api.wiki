@@ -16,7 +16,7 @@ The country code to use for retrieving the artist information. Defaults to "US".
 
 ## Returns
 
-`Promise`\<[Artist](../models/Artist)\>
+`Promise`\<[Artist](Artist)\>
 
 A promise that resolves to an Artist object containing the artist information.
 

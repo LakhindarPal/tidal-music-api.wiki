@@ -16,7 +16,7 @@ The country code to use for retrieving the album information. Defaults to "US".
 
 ## Returns
 
-`Promise`\<[Album](../models/Album)\>
+`Promise`\<[Album](Album)\>
 
 A promise that resolves to an Album object containing the album information.
 

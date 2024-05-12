@@ -12,7 +12,7 @@ The ID of the video.
 
 ## Returns
 
-`Promise`\<[Video](../models/Video)\>
+`Promise`\<[Video](Video)\>
 
 A promise that resolves to the video information.
 

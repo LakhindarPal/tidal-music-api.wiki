@@ -16,7 +16,7 @@ The country code to use for retrieving the playlist information. Defaults to "US
 
 ## Returns
 
-`Promise`\<[Playlist](../models/Playlist)\>
+`Promise`\<[Playlist](Playlist)\>
 
 A promise that resolves to a Playlist object containing the playlist information.
 

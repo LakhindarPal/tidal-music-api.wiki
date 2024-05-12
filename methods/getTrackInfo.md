@@ -16,7 +16,7 @@ The country code to use for retrieving the track information. Defaults to "US".
 
 ## Returns
 
-`Promise`\<[Track](../models/Track)\>
+`Promise`\<[Track](Track)\>
 
 A promise that resolves to a Track object containing the track information.
 
